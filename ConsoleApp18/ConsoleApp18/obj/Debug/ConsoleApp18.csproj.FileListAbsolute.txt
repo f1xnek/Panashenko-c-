@@ -1,0 +1,7 @@
+C:\Users\kozme\OneDrive\колледж\программирование\c#\ConsoleApp18\ConsoleApp18\bin\Debug\ConsoleApp18.exe.config
+C:\Users\kozme\OneDrive\колледж\программирование\c#\ConsoleApp18\ConsoleApp18\bin\Debug\ConsoleApp18.exe
+C:\Users\kozme\OneDrive\колледж\программирование\c#\ConsoleApp18\ConsoleApp18\bin\Debug\ConsoleApp18.pdb
+C:\Users\kozme\OneDrive\колледж\программирование\c#\ConsoleApp18\ConsoleApp18\obj\Debug\ConsoleApp18.csproj.AssemblyReference.cache
+C:\Users\kozme\OneDrive\колледж\программирование\c#\ConsoleApp18\ConsoleApp18\obj\Debug\ConsoleApp18.csproj.CoreCompileInputs.cache
+C:\Users\kozme\OneDrive\колледж\программирование\c#\ConsoleApp18\ConsoleApp18\obj\Debug\ConsoleApp18.exe
+C:\Users\kozme\OneDrive\колледж\программирование\c#\ConsoleApp18\ConsoleApp18\obj\Debug\ConsoleApp18.pdb
