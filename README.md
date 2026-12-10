@@ -1,1 +1,0 @@
-# Panashenko-c-
