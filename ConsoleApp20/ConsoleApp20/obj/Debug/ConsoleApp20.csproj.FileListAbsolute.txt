@@ -1,0 +1,7 @@
+C:\Users\kozme\OneDrive\колледж\программирование\c#\ConsoleApp20\ConsoleApp20\bin\Debug\ConsoleApp20.exe.config
+C:\Users\kozme\OneDrive\колледж\программирование\c#\ConsoleApp20\ConsoleApp20\bin\Debug\ConsoleApp20.exe
+C:\Users\kozme\OneDrive\колледж\программирование\c#\ConsoleApp20\ConsoleApp20\bin\Debug\ConsoleApp20.pdb
+C:\Users\kozme\OneDrive\колледж\программирование\c#\ConsoleApp20\ConsoleApp20\obj\Debug\ConsoleApp20.csproj.AssemblyReference.cache
+C:\Users\kozme\OneDrive\колледж\программирование\c#\ConsoleApp20\ConsoleApp20\obj\Debug\ConsoleApp20.csproj.CoreCompileInputs.cache
+C:\Users\kozme\OneDrive\колледж\программирование\c#\ConsoleApp20\ConsoleApp20\obj\Debug\ConsoleApp20.exe
+C:\Users\kozme\OneDrive\колледж\программирование\c#\ConsoleApp20\ConsoleApp20\obj\Debug\ConsoleApp20.pdb
